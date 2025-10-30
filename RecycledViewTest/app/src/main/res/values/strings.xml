@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">RecycledViewTest</string>
+    <string name="NombreApp">Tasks App</string>
+    <string name="Categories">Categories</string>
+    <string name="Category">Category</string>
+    <string name="Task">Task</string>
+    <string name="TaskInput">Enter Task</string>
+    <string name="Football">Football</string>
+    <string name="Rugby">Rugby</string>
+    <string name="Tennis">Tennis</string>
+    <string name="Other">Other</string>
+    <string name="ButtonAddTask">Add Task</string>
+</resources>

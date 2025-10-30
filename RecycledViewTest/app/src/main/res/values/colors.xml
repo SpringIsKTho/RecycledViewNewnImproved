@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#FA4747</color>
+    <color name="TaskAppText">#FFFFFFFF</color>
+    <color name="TaskAppBg">#09944E</color>
+    <color name="TaskAppBgLight">#62D399</color>
+    <color name="Football_Category">#00FF00</color>
+    <color name="Rugby_Category">#423101</color>
+    <color name="Tennis_Category">#C0FF00</color>
+    <color name="Other_Category">#434543</color>
+</resources>
